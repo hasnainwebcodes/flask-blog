@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+
+{% block title %}About - My Blog{% endblock %}
+
+{% block header %}
+<header class="masthead" style="background-image: url('{{ url_for('static', filename='assets/img/about-bg.jpg') }}')">
+    <div class="container position-relative px-4 px-lg-5">
+        <div class="row gx-4 gx-lg-5 justify-content-center">
+            <div class="col-md-10 col-lg-8 col-xl-7">
+                <div class="page-heading">
+                    <h1>About Me</h1>
+                    <span class="subheading">This is what I do.</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+{% endblock %}
+
+{% block content %}
+<div class="row gx-4 gx-lg-5 justify-content-center">
+    <div class="col-md-10 col-lg-8 col-xl-7">
+        <p>This blog is a learning project built with the Flask web framework.
+
+My goal in creating this site was to gain hands-on experience with a powerful and flexible Python framework. By building this blog from scratch, I've learned about:
+
+Routing and handling HTTP requests.
+
+Working with templates using Jinja2.
+
+Managing a database (or a simple data structure) to store blog posts.
+
+Structuring a web application for scalability.
+
+This site serves as a live portfolio piece, demonstrating my ability to develop and deploy web applications. It's a place where I can share my thoughts and insights while continuously improving my development skills.</p>
+    </div>
+</div>
+{% endblock %}
